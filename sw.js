@@ -1,4 +1,4 @@
-const CACHE = "passo-shell-0.8.0";
+const CACHE = "passo-shell-0.8.1";
 const SHELL = [
   "/",
   "/manifest.webmanifest",
